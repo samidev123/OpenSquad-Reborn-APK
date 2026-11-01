@@ -4,7 +4,7 @@ Repository for the official OpenSquad: Reborn APK, a modification of the origina
 ![Screenshot](Images/os_load.png)
 
 # Requirements and usage
-- Android device with Android 10 or higher
+- 64-bit Android device with Android 10 or higher
 
 - Pydroid 3 (for running the server)
 
